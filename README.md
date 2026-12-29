@@ -4,7 +4,7 @@ Ein JL Audio 12W6 (v1) unter dem Ladeboden eines Octavia Combi iV (Plug-in-Hybri
 
 ![Box in der gescannten Mulde](bilder/ansicht_mulde.jpg)
 
-**[index.html](index.html)** enthält die ganze Beschreibung mit drehbarem 3D-Modell. Herunterladen und im Browser öffnen, sie läuft ohne Internet. GitHub selbst zeigt nur den Quelltext.
+**[Ganze Beschreibung mit drehbarem 3D-Modell](https://juvgut.github.io/octavia-iv-subwoofer/)**. Die Seite läuft auch ohne Internet: [index.html](index.html) herunterladen und im Browser öffnen.
 
 | | Entwurf G3 |
 |---|---|
