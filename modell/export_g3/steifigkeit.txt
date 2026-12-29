@@ -1,0 +1,5 @@
+G3 Laminat 5 mm, E 7 GPa, Netz 12 mm: Druck 2756 Pa, Restkraft 0.9 %
+  Schale verformt sich höchstens 0.22 mm bei [270. 422. -60.], ganze Box 0.22 mm
+  Volumenänderung 10.7 cm3 = 1.8 % der Membran, Verlust 0.16 dB
+  Tiefste Eigenfrequenzen 191, 211, 229, 310 Hz, erste bei [-23. 361. -51.]
+  Netz: 20654 Schalendreiecke, längste Kante 18 mm, Knoten 13699, gekoppelt {'Schale/Schallwand': 396, 'Seitenwand rechts': (59, 31), 'Rippe 1': (52, 30), 'Rippe 2': (37, 30), 'Rippe 3': (61, 32), 'Winkelrippe links': (34, 0), 'Winkelrippe rechts': (34, 0)}

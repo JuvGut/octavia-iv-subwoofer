@@ -1,0 +1,28 @@
+Chassis Mitte x -35, y 221
+Brutto 35.6 l, Holz innen 2.9 l, NETTO 30.0 l, Qtc 1.10
+Gewicht ohne Chassis: GFK 3.9 kg + Holz 6.3 kg = 10.2 kg
+Kleinster Rand Flansch bis Kante Schallwand: 18 mm (Ziel 28)
+Luft am Magneten zur GFK-Wand 5 mm, am Korb 24 mm (Korbform angenommen)
+Luft über Sicke bei vollem Hub: 8.2 mm (mind. 8)
+Abstand Schale zu Blech und Blende: kleinster 3.3 mm bei [ 142.  352. -115.]
+Abstand Schale zu Unterseite Schaumstoffwanne: kleinster 3.3 mm bei [-312.  276. -137.]
+Abstand Schallwand zu Blech, Blende und Wanne: kleinster 3.7 mm
+Senkrecht einsetzbar: ja, kleinste senkrechte Luft 2.9 mm
+Dichtheit mit gefüllter Klebefuge an der Seitenwand: dicht, Innenraum 33.0 l
+Ohne Füllung: undicht. Fuge 24 cm3, bis ca. 9 mm breit
+Gegenprobe ohne Seitenwand: undicht, wie erwartet
+Kollisionen: 0
+Freier Raum rechts: 13.7 l, Spule 240 mm liegt bei x 403, y 272 mit 118 mm Höhe bis Ladeboden
+Freie Breite auf Höhe der Schallwand: links 2 mm, rechts 250 mm
+Mulde mit Faktor 0.98: brutto 34.5 l, Rand 11 mm
+Mulde mit Faktor 0.99: brutto 35.0 l, Rand 15 mm
+Mulde mit Faktor 1.01: brutto 36.2 l, Rand 21 mm
+Mulde mit Faktor 1.02: brutto 36.7 l, Rand 24 mm
+Holzteile (mm, Hüllmass, Form von der fertigen Schale abnehmen)
+  Schallwand: 748 x 378 x 19, Körper 1
+  Seitenwand rechts: 358 x 246 x 19, Körper 1
+  Rippe 1: 362 x 188 x 19, Körper 1
+  Rippe 2: 348 x 74 x 19, Körper 1
+  Rippe 3: 366 x 250 x 19, Körper 1
+  Winkelrippe links: 196 x 186 x 19, Körper 1
+  Winkelrippe rechts: 198 x 184 x 19, Körper 1

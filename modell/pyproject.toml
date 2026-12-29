@@ -1,0 +1,9 @@
+[project]
+name = "subwoofer-cad"
+version = "0.1.0"
+description = "Parametrisches Modell: Subwoofer-Gehäuse und Kofferraummulde"
+requires-python = ">=3.12,<3.14"
+dependencies = ["build123d (>=0.15.0,<0.16.0)", "vtk (>=9.7.3,<10.0.0)", "usd-core (>=26.11,<27.0)"]
+
+[tool.poetry]
+package-mode = false
